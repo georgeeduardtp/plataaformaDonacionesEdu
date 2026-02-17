@@ -1,0 +1,14 @@
+{
+  "login.title": "Sign In",
+  "login.subtitle": "Access your donations account",
+  "login.emailLabel": "Email",
+  "login.emailPlaceholder": "your@email.com",
+  "login.passwordLabel": "Password",
+  "login.passwordPlaceholder": "••••••••",
+  "login.loginButton": "Sign In",
+  "login.loginButtonLoading": "Signing in...",
+  "login.noAccount": "Don't have an account?",
+  "login.guestAccess": "Continue as guest",
+  "login.successMessage": "Login successful! Welcome back.",
+  "login.errorGeneral": "Login error. Please try again."
+}

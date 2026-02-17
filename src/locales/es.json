@@ -1,0 +1,14 @@
+{
+  "login.title": "Iniciar Sesión",
+  "login.subtitle": "Accede a tu cuenta de donaciones",
+  "login.emailLabel": "Email",
+  "login.emailPlaceholder": "tu@email.com",
+  "login.passwordLabel": "Contraseña",
+  "login.passwordPlaceholder": "••••••••",
+  "login.loginButton": "Acceder",
+  "login.loginButtonLoading": "Entrando...",
+  "login.noAccount": "¿No tienes cuenta?",
+  "login.guestAccess": "Iniciar como invitado",
+  "login.successMessage": "¡Inicio de sesión exitoso! Bienvenido de vuelta.",
+  "login.errorGeneral": "Error al iniciar sesión. Inténtalo de nuevo."
+}
